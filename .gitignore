@@ -1,0 +1,17 @@
+# pens-rationalize: product delta over pen kelpie .gitignore (canonical: gi-all Pens template)
+build/
+fast-model-test-1795329892.log
+fix-tau-1795329818.log
+model-circuit-breaker-1795329863.log
+tau-brush-cargo.log
+tau-brush-check2.log
+tau-brush-check.log
+tau-brush-restore-setup.log
+tau-forced-tool-test.log
+tau-glob-test.log
+tau-main-iso-check.log
+tau-main-walker-check.log
+tau-test2.log
+tau-test3.log
+tau-test.log
+*.tmp
